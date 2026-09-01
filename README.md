@@ -3,8 +3,6 @@
 Mini e-commerce de barrio: catálogo de productos → carrito → **generar boleta** con cálculo
 automático de impuesto (15%) → historial de boletas con desglose.
 
-**Demo en vivo:** https://carvuk.kindtools.co
-
 ---
 
 ## Casos de uso implementados
